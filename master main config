@@ -1,3 +1,7 @@
 chanes
 switched master to main
+<<<<<<< HEAD
 local changes veeramani
+=======
+master branch changed to veeramani
+>>>>>>> 9614231 (master changed to veeramani)
